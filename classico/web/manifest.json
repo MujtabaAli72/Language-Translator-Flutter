@@ -1,0 +1,87 @@
+{
+    "name": "classico",
+    "short_name": "classico",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#0175C2",
+    "theme_color": "#0175C2",
+    "description": "A new Flutter project.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ],
+    "screenshots": [
+        {
+            "src": "screenshots/screenshot1.png",
+            "sizes": "1080x1920",
+            "type": "image/png"
+        },
+        {
+            "src": "screenshots/screenshot2.png",
+            "sizes": "1080x1920",
+            "type": "image/png"
+        }
+    ],
+    "related_applications": [],
+    "categories": ["entertainment", "utilities", "productivity"],
+    "lang": "en-US",
+    "dir": "ltr",
+    "ui_customizations": {
+        "button_style": {
+            "background_color": "#FF5733",
+            "border_radius": "12px",
+            "text_color": "#FFFFFF",
+            "hover_effect": {
+                "background_color": "#C70039",
+                "text_color": "#FFFFFF"
+            },
+            "font": {
+                "size": "16px",
+                "family": "Arial, sans-serif"
+            },
+            "padding": "10px 20px",
+            "icon": {
+                "position": "left",
+                "spacing": "8px"
+            }
+        },
+        "side_widgets": [
+            {
+                "name": "Add Icon",
+                "action": "add_icon",
+                "tooltip": "Add a new icon to your design",
+                "icon": "icons/add-icon.png"
+            },
+            {
+                "name": "Cover Customization",
+                "action": "customize_cover",
+                "tooltip": "Customize the cover of your project",
+                "icon": "icons/customize-cover.png"
+            }
+        ]
+    }
+}
